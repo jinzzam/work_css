@@ -1,0 +1,36 @@
+@charset "utf-8";
+
+* {
+    margin : 0px;
+    padding: 0px;
+}
+
+main {
+    width: 100%;
+    height: 100vh;
+    background: lightcyan;
+}
+
+section {
+    border: 10px solid blue;
+    display: flex;
+    /* 자식 요소를 세로로 변경 */
+    /* flex-flow: row wrap; */
+    /* 자식 요소를 가로로 변경 */
+    /* flex-flow: column wrap; */
+    /* 자식 요소를 가운데에 정렬 */
+    /* justify-content: center; */
+    /* 자식 요소를 양끝부터 여백 추가되어 정렬 */
+    /* justify-content: space-between; */
+    /* 자식 요소를 양끝 여백 추가되어 정렬 */
+    /* justify-content: space-around; */
+    /* 자식 요소의 여백이 균등하게 정렬 */
+    justify-content: space-evenly;
+}
+section article {
+    width: 100px;
+    height : 100px;
+    background : aqua;
+    border: 1px solid #000;
+
+}

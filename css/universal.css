@@ -1,0 +1,7 @@
+@charset "utf-8";
+
+/* 전체 선택자 */
+/* html, body, div, h1, p, a .. */
+*{
+    border: 1px solid red;
+}

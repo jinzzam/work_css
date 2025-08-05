@@ -1,0 +1,15 @@
+@charset "utf-8";
+
+header {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.title {
+    font-size: x-large;
+    font-style: bold;
+}
+
+#name {
+    cursor: text;
+}

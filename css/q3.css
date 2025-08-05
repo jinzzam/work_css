@@ -1,0 +1,14 @@
+@charset "utf-8";
+
+.container {
+    width: 500px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    line-height: 2.0;
+}
+
+span {
+    font-weight: 700;
+    color: #ad3000;
+}
+

@@ -1,0 +1,42 @@
+@charset "utf-8";
+
+
+#num1 {
+   border: 5px solid green;
+   margin: 10px;
+   width: 300px;
+   height: 300px;
+}
+#num2 {
+   border: 5px solid green;
+   margin: 10px;
+   width: 300px;
+   height: 300px;
+}
+
+/* 테두리에 곡선을 설정하기 */
+.box1 {
+   width: 200px;
+   height: 200px;
+   background-color: blue;
+   margin: 50px;
+   float: left;
+   border-radius: 30px;
+   /* display: inline; */
+   /* position: relative; */
+   /* border: 5px solid black; */
+}
+
+.box2 {
+   width: 200px;
+   height: 200px;
+   background-color: red;
+   margin: 50px;
+   /* margin에서 수직으로는 중첩됨 */
+   /* 수평으로는 불가 */
+   float: left;
+   border-radius: 50%;
+   /* position: relative; */
+   /* border: 5px solid black; */
+   
+}

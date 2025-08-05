@@ -1,0 +1,44 @@
+@charset "utf-8";
+
+.hyper {
+    font-size: x-large;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    position: relative;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+}
+
+ul li::before {
+    content: " ";
+    position: absolute;
+    width: 5px;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    background-color: darkred;
+}
+
+.dotted {
+    width: auto;
+    border: 1px dotted #ccc;
+    margin: 10px auto;
+    padding: 10px;
+    border-left: none;
+    border-right: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+* {
+    text-align: left;
+}

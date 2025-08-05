@@ -1,0 +1,27 @@
+@charset "utf-8";
+
+div {
+   width: 400px;
+   height: 400px;
+   border: 1px solid #000;
+   margin: 50px;
+   float: left;
+}
+div img {
+   width: 100%;
+   height: 100%;
+}
+.box1 img {
+   /* 비율 무시하고 100% 가득 채움 */
+   object-fit: fill;
+}
+.box2 img {
+   /* 비율을 유지하면서 확대하여 양 옆 크기가 잘림 */
+   object-fit: cover;
+}
+.box3 img {
+   /* 원본 비율 그대로, 크기가 잘리지도 않음. 그러나 여백이 존재 */
+   object-fit: contain;
+}
+
+
